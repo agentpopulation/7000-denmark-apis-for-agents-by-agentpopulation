@@ -1,0 +1,38 @@
+{
+ "repo": "7000-denmark-apis-for-agents-by-agentpopulation",
+ "title": "Denmark API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 7028,
+ "unique_urls": 7028,
+ "services": 48,
+ "formats": {
+  "json": 7021,
+  "csv": 2,
+  "geojson": 5
+ },
+ "categories": {
+  "Government & Open Data": 4970,
+  "Navigation & Geo/Maps": 2051,
+  "Weather & Climate": 5,
+  "Science": 1,
+  "Environment": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `DK` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Denmark_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 7028
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
